@@ -1,4 +1,4 @@
-<!-- Typing SVG Animation Header -->
+ <!-- Typing SVG Animation Header -->
 <div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=Hey!+Nice+to+meet+you+%F0%9F%91%8B;I'm+Naeem+Islam;Full-Stack+Web+Developer" alt="Typing SVG" />
@@ -59,10 +59,10 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[Event & Ticket Booking API](https://github.com/Naeem-14)** | REST API featuring JWT authentication, role-based access (attendee/organizer), and ticket booking management. | Express, TypeScript, PostgreSQL |
-| **[TasteLab](https://github.com/Naeem-14)** | Responsive recipe discovery app with multi-criteria filtering, custom recipe creation, and a Cooking 101 hub. | React, Tailwind CSS v4, React Router |
-| **[Muscle Gym](https://github.com/Naeem-14)** | Multi-page fitness web app featuring a full-screen video hero, pricing tiers, and keyboard-accessible gallery lightbox. | React, Tailwind CSS v4, React Router |
-| **[TrackFlow](https://github.com/Naeem-14)** | Productivity suite with a categorized To-Do list, animated SVG Pomodoro timer, notes, and dark/light theme toggle. | HTML, CSS, Vanilla JS |
+| **[Muscle Gym](https://github.com/Naeem-14)** | A multi-page gym website featuring home, about, pricing, and gallery sections. | React, Tailwind CSS, React Router, Motion |
+| **[Barakaal Emara](https://github.com/Naeem-14)** | A clean, single-page website built for a construction company. | React, Tailwind CSS v4, React Router |
+| **[TrackFlow](https://github.com/Naeem-14)** | An all-in-one productivity app combining a standard/Pomodoro timer, notes, and a to-do list. | HTML, CSS, Vanilla JS |
+| **[Portfolio Project](https://github.com/Naeem-14)** | A fan-made concept portfolio website created as a fun design and build project. | HTML, CSS, Vanilla JS |
 
 <br />
 
