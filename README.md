@@ -79,4 +79,16 @@
   <a href="#">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+
+  <br />
+
+## 📈 Contribution Activity
+
+<div align="center">
+  <!-- GitHub Streak Stats -->
+  <img src="https://streak-stats.demolab.com?user=Naeem-14&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br /><br />
+  <!-- Contribution Activity Line Graph -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Naeem-14&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+</div>
 </div>
