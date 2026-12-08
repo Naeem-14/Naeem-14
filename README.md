@@ -59,10 +59,10 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[Muscle Gym](https://github.com/Naeem-14)** | A multi-page gym website featuring home, about, pricing, and gallery sections. | React, Tailwind CSS, React Router, Motion |
-| **[Barakaal Emara](https://github.com/Naeem-14)** | A clean, single-page website built for a construction company. | React, Tailwind CSS v4, React Router |
-| **[TrackFlow](https://github.com/Naeem-14)** | An all-in-one productivity app combining a standard/Pomodoro timer, notes, and a to-do list. | HTML, CSS, Vanilla JS |
-| **[Portfolio Project](https://github.com/Naeem-14)** | A fan-made concept portfolio website created as a fun design and build project. | HTML, CSS, Vanilla JS |
+| **[Muscle Gym](https://github.com/Naeem-14/muscle-gym)** | A multi-page gym website featuring home, about, pricing, and gallery sections. | React, Tailwind CSS, React Router, Motion |
+| **[Barakaal Emara](https://github.com/Naeem-14/baraka-al-imara)** | A clean, single-page website built for a construction company. | React, Tailwind CSS v4, React Router |
+| **[TrackFlow](https://github.com/Naeem-14/TrackFlow)** | An all-in-one productivity app combining a standard/Pomodoro timer, notes, and a to-do list. | HTML, CSS, Vanilla JS |
+| **[Portfolio Project](https://github.com/Naeem-14/Portfolio_Project)** | A fan-made concept portfolio website created as a fun design and build project. | HTML, CSS, Vanilla JS |
 
 <br />
 
