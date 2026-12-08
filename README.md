@@ -7,7 +7,7 @@
 
 <!-- Welcome & Bio -->
 <p align="center">
-  Welcome to my corner of GitHub! I'm a full-stack web developer focused on building clean, responsive user interfaces and scalable backend APIs. Currently sharpening my skills in TypeScript, PostgreSQL, and modern web animations.
+  I'm Naeem, Fullstack developer from  Dhaka, Bangladesh. Currently sharpening my skills in TypeScript, PostgreSQL, and modern web animations.
 </p>
 
 <br />
